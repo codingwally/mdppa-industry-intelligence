@@ -177,6 +177,42 @@
   ],
   "checks": [
     {
+      "id": "e6d196d1-f5d9-4988-bccd-9d2d878dd651",
+      "leadId": "HND-003",
+      "channel": "Website",
+      "checkedAt": "2026-12-06T02:59:59.955Z",
+      "status": "Observed",
+      "detail": "The registered motorcycle product was matched in public page content. Captured price and photo need analyst review; inventory and authenticity are not established.",
+      "httpStatus": 200,
+      "contentHash": "7d89698d48e1e03ce58153b8ad9f0b02940b3fda62abaa15ff216dabb95bc34e",
+      "changed": false,
+      "observationVerified": true
+    },
+    {
+      "id": "4671be70-0835-407e-9c70-e4c4a80f9ab6",
+      "leadId": "HND-002",
+      "channel": "Facebook",
+      "checkedAt": "2026-12-06T02:59:59.858Z",
+      "status": "Blocked by robots",
+      "detail": "robots.txt disallows automated retrieval. Last research observation retained; no bypass attempted.",
+      "httpStatus": null,
+      "contentHash": null,
+      "changed": false,
+      "observationVerified": false
+    },
+    {
+      "id": "dbf4402f-5763-4de4-835e-7610739eb86e",
+      "leadId": "HND-001",
+      "channel": "Ecommerce",
+      "checkedAt": "2026-12-06T02:59:58.557Z",
+      "status": "Identity not verified",
+      "detail": "The named motorcycle product could not be matched to the returned page. Previous evidence retained.",
+      "httpStatus": 200,
+      "contentHash": null,
+      "changed": false,
+      "observationVerified": false
+    },
+    {
       "id": "940bd2fe-157d-4de7-9934-838307550448",
       "leadId": "HND-003",
       "channel": "Website",
@@ -1219,45 +1255,17 @@
       "contentHash": null,
       "changed": false,
       "observationVerified": false
-    },
-    {
-      "id": "2c8e170c-56ba-46c5-a58f-c865fe44f0ee",
-      "leadId": "HND-003",
-      "channel": "Website",
-      "checkedAt": "2026-11-06T02:01:02.408Z",
-      "status": "Observed",
-      "detail": "The registered motorcycle product was matched in public page content. Captured price and photo need analyst review; inventory and authenticity are not established.",
-      "httpStatus": 200,
-      "contentHash": "7d89698d48e1e03ce58153b8ad9f0b02940b3fda62abaa15ff216dabb95bc34e",
-      "changed": false,
-      "observationVerified": true
-    },
-    {
-      "id": "ead14240-368d-4fdc-abc5-c1f75194e9c0",
-      "leadId": "HND-002",
-      "channel": "Facebook",
-      "checkedAt": "2026-11-06T02:01:02.308Z",
-      "status": "Blocked by robots",
-      "detail": "robots.txt disallows automated retrieval. Last research observation retained; no bypass attempted.",
-      "httpStatus": null,
-      "contentHash": null,
-      "changed": false,
-      "observationVerified": false
-    },
-    {
-      "id": "e42f553c-3d2e-4f49-b1ac-835ea2ca7fff",
-      "leadId": "HND-001",
-      "channel": "Ecommerce",
-      "checkedAt": "2026-11-06T02:01:01.201Z",
-      "status": "Identity not verified",
-      "detail": "The named motorcycle product could not be matched to the returned page. Previous evidence retained.",
-      "httpStatus": 200,
-      "contentHash": null,
-      "changed": false,
-      "observationVerified": false
     }
   ],
   "runs": [
+    {
+      "id": "611cca56-010e-45eb-9dd6-22611f21bf58",
+      "startedAt": "2026-12-06T02:59:58.557Z",
+      "finishedAt": "2026-12-06T03:00:00.566Z",
+      "observed": 1,
+      "restricted": 2,
+      "trigger": "Daily GitHub workflow"
+    },
     {
       "id": "b937516c-6633-4e99-ad9b-84254dda1ef7",
       "startedAt": "2026-12-05T03:22:47.498Z",
@@ -1486,14 +1494,6 @@
       "id": "e6616c02-30a6-44e6-b92f-ae5ac62252c9",
       "startedAt": "2026-11-07T01:40:03.382Z",
       "finishedAt": "2026-11-07T01:40:05.649Z",
-      "observed": 1,
-      "restricted": 2,
-      "trigger": "Daily GitHub workflow"
-    },
-    {
-      "id": "7d009c28-1520-4685-a6bd-d87edf9ddf39",
-      "startedAt": "2026-11-06T02:01:01.201Z",
-      "finishedAt": "2026-11-06T02:01:02.937Z",
       "observed": 1,
       "restricted": 2,
       "trigger": "Daily GitHub workflow"
